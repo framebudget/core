@@ -2,6 +2,25 @@
 
 Every release of the framebudget library, newest first, split by package: `@framebudget/core`, `@framebudget/react` and `framebudget`. Releases up to 0.2.1 are split into the library and the website (framebudget.dev), which now has its own changelog in [framebudget/website](https://github.com/framebudget/website).
 
+## [0.9.1] - 2026-12-09
+
+### @framebudget/core
+
+No changes.
+
+### Framework bindings
+
+#### Fixes
+
+- **deps:** patch vulnerable dev dependencies (#34) ([864dec0](https://github.com/framebudget/core/commit/864dec06e0a36f009b041c658e1cfc0d680027f7)) ([#34](https://github.com/framebudget/core/pull/34))
+
+### framebudget
+
+#### Other changes
+
+- **readme:** add badges, privacy and license (#32) ([ea27325](https://github.com/framebudget/core/commit/ea2732525e39fbfa7b833a1faa13559c1b34a923)) ([#32](https://github.com/framebudget/core/pull/32))
+- **repo:** add contributing and security files (#33) ([136a190](https://github.com/framebudget/core/commit/136a190ceda4be4e2949768de7d8b993c76692d4)) ([#33](https://github.com/framebudget/core/pull/33))
+
 ## [0.9.0] - 2026-10-20
 
 ### @framebudget/core
