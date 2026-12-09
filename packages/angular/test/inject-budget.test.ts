@@ -5,6 +5,7 @@ import { Tier } from "@framebudget/core";
 import {
   Component,
   createComponent,
+  Injector,
   provideZonelessChangeDetection,
   runInInjectionContext,
   signal,
@@ -38,7 +39,8 @@ describe("injectBudget and injectTier", () => {
   it("answer false and Lite until the first render, as on the server and through hydration", async () => {
     const fake = fakeBudget(["parallax"], Tier.Full);
     const app = await bootstrap(fake);
-    const [allowed, tier] = runInInjectionContext(app.injector, () => [injectBudget("parallax"), injectTier()]);
+    const injector = app.injector.get(Injector);
+    const [allowed, tier] = runInInjectionContext(injector, () => [injectBudget("parallax"), injectTier()]);
     expect([allowed(), tier()]).toEqual([false, "Lite"]);
     expect(fake.listeners()).toBe(0);
 
